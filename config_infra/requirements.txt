@@ -1,0 +1,15 @@
+ultralytics        # YOLOv8
+opencv-python      # video frames చదవడానికి
+numpy
+sqlalchemy
+fastapi
+uvicorn
+redis
+pandas
+openpyxl           # store layout xlsx చదవడానికి
+python-dotenv
+streamlit
+psycopg2
+streamlit-autorefresh
+plotly
+statsmodels
